@@ -1,0 +1,199 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #102436;
+  background: linear-gradient(180deg, #f5f9ff 0%, #eaf1f9 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 10%, #ffffff 0%, #edf4fb 45%, #e2ebf5 100%);
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.hero {
+  border: 1px solid #c6d7ea;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 18px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 8px 0 0;
+  color: #345270;
+}
+
+.metrics-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.metric-card {
+  border: 1px solid #c8d9ea;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 12px;
+}
+
+.metric-card h3 {
+  margin: 0;
+  color: #26425d;
+  font-size: 0.96rem;
+}
+
+.metric-value {
+  margin: 8px 0 4px;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.metric-note {
+  margin: 0;
+  color: #506a83;
+  font-size: 0.86rem;
+}
+
+.panel {
+  border: 1px solid #c5d7e9;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 16px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  color: #203d59;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #b8cce0;
+  border-radius: 8px;
+  padding: 9px 10px;
+  background: #fbfdff;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #ffffff;
+  background: linear-gradient(90deg, #006a8d, #0084ab);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #d6e3f0;
+  padding: 9px 7px;
+  font-size: 0.94rem;
+}
+
+.session-badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.session-active {
+  background: #dff3ff;
+  color: #1d5579;
+}
+
+.session-finalized {
+  background: #dcf7e6;
+  color: #1e6a3e;
+}
+
+.status-strip {
+  border: 1px solid #c5d7e9;
+  border-radius: 10px;
+  background: #f7fbff;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.error-text {
+  color: #a1251b;
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .status-strip {
+    flex-direction: column;
+  }
+}
