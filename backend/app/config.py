@@ -17,6 +17,7 @@ class Settings:
     cors_origins: list[str]
     max_payload_bytes: int
     enable_hsts: bool
+    api_key: str
 
 
 _DEFAULT_ALLOWED_HOSTS = "localhost,127.0.0.1,testserver"
@@ -32,4 +33,5 @@ def get_settings() -> Settings:
         cors_origins=_split_csv(os.getenv("INTERVIEW_OS_CORS_ORIGINS", _DEFAULT_CORS_ORIGINS)),
         max_payload_bytes=int(os.getenv("INTERVIEW_OS_MAX_PAYLOAD_BYTES", "4194304")),
         enable_hsts=os.getenv("INTERVIEW_OS_ENABLE_HSTS", "false").lower() == "true",
+        api_key=os.getenv("INTERVIEW_OS_API_KEY", "").strip(),
     )
